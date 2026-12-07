@@ -25,6 +25,9 @@ Published with GitHub Pages: https://Miroxen1.github.io/portfolio/
 | `style.css` | All styling, responsive layout |
 | `script.js` | Mobile menu, scroll-spy nav, skill-bar animation, contact form |
 | `profile.jpg` | Profile photo — Talha Ahmed's photo |
+| `project-hotel.jpg` | Project image — Hotel Room Booking System |
+| `project-restaurant.jpg` | Project image — Restaurant Portfolio Website |
+| `project-business.jpg` | Project image — Business Websites for Unique FSL Group |
 
 ## Run locally
 
