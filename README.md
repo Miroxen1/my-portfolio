@@ -15,7 +15,7 @@ Built with plain **HTML5, CSS3 and JavaScript** — no frameworks, no build step
 
 ## Live site
 
-Published with GitHub Pages: https://Miroxen1.github.io/portfolio/
+Published with GitHub Pages: https://Miroxen1.github.io/my-portfolio/
 
 ## Files
 
