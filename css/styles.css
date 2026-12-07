@@ -463,18 +463,7 @@ a:hover { text-decoration: underline; }
   .timeline::before { left: 14px; }
   .timeline-item { padding-left: 44px; }
   .timeline-item::before { left: 7px; }
-  .timeline-item .year {
-    position: static;
-    display: inline-block;
-    width: auto;
-    text-align: left;
-    margin: 0 8px 6px 0;
-    padding: 3px 12px;
-    background: #eff6ff;
-    border-radius: 999px;
-    white-space: nowrap;
-  }
-  .timeline-item h3 { display: inline; }
+  .timeline-item .year { position: static; display: block; text-align: left; margin-bottom: 4px; }
   .menu-btn { display: flex; }
   .nav-links {
     display: none;
