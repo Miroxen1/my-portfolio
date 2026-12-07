@@ -10,7 +10,7 @@ Built with plain **HTML5, CSS3 and JavaScript** — no frameworks, no build step
 - **About Me** — background, career goals, interests
 - **Skills** — animated progress bars + tool chips
 - **Projects** — Hotel Room Booking System, Restaurant Portfolio Website, Business Websites for Unique FSL Group
-- **Education** — SSC 2023, HSC 2025, B.Sc (Hons) Mathematics (ongoing)
+- **Education & Work Experience** — SSC 2023, HSC 2025, B.Sc (Hons) Mathematics (ongoing); AD Computer, Unique FSL
 - **Contact** — email, phone, location, contact form (opens the visitor's email app)
 
 ## Live site
