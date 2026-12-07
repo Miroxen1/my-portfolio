@@ -10,7 +10,7 @@ Built with plain **HTML5, CSS3 and JavaScript** — no frameworks, no build step
 - **About Me** — background, career goals, interests
 - **Skills** — animated progress bars + tool chips
 - **Projects** — Hotel Room Booking System, Restaurant Portfolio Website, Business Websites for Unique FSL Group
-- **Education** — SSC 2023, HSC 2025, B.Sc (Hons) Mathematics (ongoing) + work experience
+- **Education** — SSC 2023, HSC 2025, B.Sc (Hons) Mathematics (ongoing)
 - **Contact** — email, phone, location, contact form (opens the visitor's email app)
 
 ## Live site
@@ -22,12 +22,12 @@ Published with GitHub Pages: https://Miroxen1.github.io/my-portfolio/
 | File | Purpose |
 | --- | --- |
 | `index.html` | Page structure and content |
-| `style.css` | All styling, responsive layout |
-| `script.js` | Mobile menu, scroll-spy nav, skill-bar animation, contact form |
-| `profile.jpg` | Profile photo — Talha Ahmed's photo |
-| `project-hotel.jpg` | Project image — Hotel Room Booking System |
-| `project-restaurant.jpg` | Project image — Restaurant Portfolio Website |
-| `project-business.jpg` | Project image — Business Websites for Unique FSL Group |
+| `css/styles.css` | All styling, responsive layout |
+| `js/script.js` | Mobile menu, scroll-spy nav, skill-bar animation, contact form |
+| `images/profile.jpg` | Profile photo — Talha Ahmed's photo |
+| `images/project-hotel.jpg` | Project image — Hotel Room Booking System |
+| `images/project-restaurant.jpg` | Project image — Restaurant Portfolio Website |
+| `images/project-business.jpg` | Project image — Business Websites for Unique FSL Group |
 
 ## Run locally
 
